@@ -1,6 +1,6 @@
 """Constants for Surtr Optimizer."""
 DOMAIN = "surtr_optimizer"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 
 CONF_BURNER = "burner_entity"
 CONF_RETURN = "return_entity"

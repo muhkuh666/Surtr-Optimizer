@@ -43,5 +43,7 @@ Die Daten liegen in `.storage` und überstehen Neustarts.
 
 Alle Werte lassen sich später unter *Konfigurieren* ändern.
 
+Icon und Logo bringt die Integration im Ordner `brand/` selbst mit. Ab Home Assistant 2026.3 zeigt Home Assistant sie automatisch an, für den hellen und den dunklen Modus.
+
 ## Lizenz
 MIT © muhkuh666
