@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+ <defs>
+  <radialGradient id="bg" cx="50%" cy="80%" r="85%"><stop offset="0" stop-color="#5a1a06"/><stop offset=".55" stop-color="#1f0904"/><stop offset="1" stop-color="#0c0503"/></radialGradient>
+  <linearGradient id="fo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff3b00"/><stop offset=".5" stop-color="#ff7a1a"/><stop offset="1" stop-color="#e53935"/></linearGradient>
+  <linearGradient id="fm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb020"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
+  <linearGradient id="fi" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fffbe6"/><stop offset=".6" stop-color="#ffe08a"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
+  <linearGradient id="blade" x1="0" x2="1"><stop offset="0" stop-color="#fff3d6"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+  <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#e53935"/><stop offset=".5" stop-color="#ffb020"/><stop offset="1" stop-color="#9ccc65"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+ </defs>
+ <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+ <rect x="3" y="3" width="250" height="250" rx="53" fill="none" stroke="#ff7a1a33" stroke-width="2"/>
+ <circle cx="128" cy="140" r="96" fill="none" stroke="#ffffff14" stroke-width="10"/>
+      <circle cx="128" cy="140" r="96" fill="none" stroke="url(#ring)" stroke-width="10" stroke-linecap="round"
+        stroke-dasharray="452 603" transform="rotate(135 128 140)"/>
+ <ellipse cx="128" cy="200" rx="70" ry="22" fill="#ff5a1f" opacity=".45" filter="url(#glow)"/>
+ <path fill="url(#fo)" d="M128 218 C78 218 58 182 70 146 C78 122 96 112 98 86 C112 100 116 116 114 130 C124 110 126 78 140 40 C152 74 176 96 186 128 C196 160 182 218 128 218 Z"/>
+ <path fill="url(#fm)" d="M128 214 C96 214 84 188 92 162 C98 144 110 138 112 120 C120 130 122 140 120 150 C130 132 134 110 142 86 C152 112 166 130 170 152 C176 186 160 214 128 214 Z"/>
+ <path fill="url(#fi)" d="M128 210 C110 210 102 194 108 178 C112 168 120 162 122 150 C128 158 130 166 128 174 C136 164 140 152 142 138 C150 156 156 170 154 184 C152 200 142 210 128 210 Z"/>
+ <!-- flaming sword -->
+ <g filter="url(#glow)" opacity=".8"><path d="M128 30 L136 52 L136 178 L120 178 L120 52 Z" fill="#ffd27a"/></g>
+ <path d="M128 28 L135 50 L135 176 L121 176 L121 50 Z" fill="url(#blade)"/>
+ <path d="M128 36 L128 172" stroke="#ff9a3c" stroke-width="2" opacity=".7"/>
+ <rect x="98" y="176" width="60" height="10" rx="4" fill="#2a1208" stroke="#ffb020" stroke-width="2.5"/>
+ <rect x="122" y="186" width="12" height="24" rx="3" fill="#2a1208" stroke="#ffb020" stroke-width="2"/>
+ <circle cx="128" cy="216" r="7" fill="#ffb020"/>
+</svg>

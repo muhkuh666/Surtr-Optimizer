@@ -1,3 +1,5 @@
+<img src="images/icon.png" width="96" align="right" alt="Surtr Optimizer">
+
 # 🔥 Surtr Optimizer
 
 **Efficiency analytics & optimizer for Wolf boilers**
