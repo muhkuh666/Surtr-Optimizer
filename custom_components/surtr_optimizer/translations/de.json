@@ -1,0 +1,103 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Surtr Optimizer",
+        "description": "Wähle die Entitäten deiner Wolf-Therme. Vorschläge wurden automatisch erkannt.",
+        "data": {
+          "burner_entity": "Brenner (Ein/Aus)",
+          "return_entity": "Rücklauftemperatur",
+          "modulation_entity": "Modulationsgrad",
+          "outside_entity": "Außentemperatur",
+          "valve_entity": "3-Wege-Ventil",
+          "gas_entity": "Gaszähler (Zählerstand, optional)",
+          "gas_factor": "Umrechnung Gas → kWh (Brennwert × Zustandszahl; 1 bei kWh-Zähler)",
+          "nominal_kw": "Nennleistung Therme für Schätzung ohne Gaszähler (0 = aus)",
+          "cond_threshold": "Brennwert-Grenze Rücklauf",
+          "room_temp": "Raum-Solltemperatur für Gradtage",
+          "heat_limit": "Heizgrenze für Gradtage",
+          "takt_good_min": "Ziel Ø Laufzeit pro Start"
+        }
+      }
+    },
+    "error": {
+      "entity_not_found": "Entität nicht gefunden"
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Surtr Optimizer",
+        "data": {
+          "burner_entity": "Brenner (Ein/Aus)",
+          "return_entity": "Rücklauftemperatur",
+          "modulation_entity": "Modulationsgrad",
+          "outside_entity": "Außentemperatur",
+          "valve_entity": "3-Wege-Ventil",
+          "gas_entity": "Gaszähler (Zählerstand, optional)",
+          "gas_factor": "Umrechnung Gas → kWh (Brennwert × Zustandszahl; 1 bei kWh-Zähler)",
+          "nominal_kw": "Nennleistung Therme für Schätzung ohne Gaszähler (0 = aus)",
+          "cond_threshold": "Brennwert-Grenze Rücklauf",
+          "room_temp": "Raum-Solltemperatur für Gradtage",
+          "heat_limit": "Heizgrenze für Gradtage",
+          "takt_good_min": "Ziel Ø Laufzeit pro Start"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "efficiency_score": {
+        "name": "Effizienz-Score"
+      },
+      "kwh_per_degree_day_7d": {
+        "name": "Verbrauch pro Gradtag (7 Tage)"
+      },
+      "starts_today": {
+        "name": "Brennerstarts heute"
+      },
+      "starts_heating_today": {
+        "name": "Starts Heizung heute"
+      },
+      "starts_dhw_today": {
+        "name": "Starts Warmwasser heute"
+      },
+      "starts_per_day_7d": {
+        "name": "Starts pro Tag (7 Tage)"
+      },
+      "avg_runtime_today": {
+        "name": "Ø Laufzeit heute"
+      },
+      "avg_runtime_7d": {
+        "name": "Ø Laufzeit (7 Tage)"
+      },
+      "burner_hours_today": {
+        "name": "Brennerstunden heute"
+      },
+      "condensing_share_today": {
+        "name": "Brennwertanteil heute"
+      },
+      "condensing_share_7d": {
+        "name": "Brennwertanteil (7 Tage)"
+      },
+      "avg_modulation_today": {
+        "name": "Ø Modulation heute"
+      },
+      "energy_today": {
+        "name": "Energie heute"
+      },
+      "energy_7d": {
+        "name": "Energie (7 Tage)"
+      },
+      "degree_days_today": {
+        "name": "Gradtage heute"
+      },
+      "degree_days_7d": {
+        "name": "Gradtage (7 Tage)"
+      }
+    }
+  }
+}

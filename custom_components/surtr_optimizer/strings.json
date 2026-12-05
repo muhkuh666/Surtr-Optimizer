@@ -1,0 +1,103 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Surtr Optimizer",
+        "description": "Select the entities of your Wolf boiler. Suggestions were detected automatically.",
+        "data": {
+          "burner_entity": "Burner (on/off)",
+          "return_entity": "Return temperature",
+          "modulation_entity": "Modulation",
+          "outside_entity": "Outside temperature",
+          "valve_entity": "3-way valve",
+          "gas_entity": "Gas meter (reading, optional)",
+          "gas_factor": "Gas → kWh factor (1 for kWh meters)",
+          "nominal_kw": "Nominal boiler power for estimate without gas meter (0 = off)",
+          "cond_threshold": "Condensing return threshold",
+          "room_temp": "Room setpoint for degree days",
+          "heat_limit": "Heating limit for degree days",
+          "takt_good_min": "Target avg runtime per start"
+        }
+      }
+    },
+    "error": {
+      "entity_not_found": "Entity not found"
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Surtr Optimizer",
+        "data": {
+          "burner_entity": "Burner (on/off)",
+          "return_entity": "Return temperature",
+          "modulation_entity": "Modulation",
+          "outside_entity": "Outside temperature",
+          "valve_entity": "3-way valve",
+          "gas_entity": "Gas meter (reading, optional)",
+          "gas_factor": "Gas → kWh factor (1 for kWh meters)",
+          "nominal_kw": "Nominal boiler power for estimate without gas meter (0 = off)",
+          "cond_threshold": "Condensing return threshold",
+          "room_temp": "Room setpoint for degree days",
+          "heat_limit": "Heating limit for degree days",
+          "takt_good_min": "Target avg runtime per start"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "efficiency_score": {
+        "name": "Efficiency score"
+      },
+      "kwh_per_degree_day_7d": {
+        "name": "Energy per degree day (7 days)"
+      },
+      "starts_today": {
+        "name": "Burner starts today"
+      },
+      "starts_heating_today": {
+        "name": "Heating starts today"
+      },
+      "starts_dhw_today": {
+        "name": "DHW starts today"
+      },
+      "starts_per_day_7d": {
+        "name": "Starts per day (7 days)"
+      },
+      "avg_runtime_today": {
+        "name": "Avg runtime today"
+      },
+      "avg_runtime_7d": {
+        "name": "Avg runtime (7 days)"
+      },
+      "burner_hours_today": {
+        "name": "Burner hours today"
+      },
+      "condensing_share_today": {
+        "name": "Condensing share today"
+      },
+      "condensing_share_7d": {
+        "name": "Condensing share (7 days)"
+      },
+      "avg_modulation_today": {
+        "name": "Avg modulation today"
+      },
+      "energy_today": {
+        "name": "Energy today"
+      },
+      "energy_7d": {
+        "name": "Energy (7 days)"
+      },
+      "degree_days_today": {
+        "name": "Degree days today"
+      },
+      "degree_days_7d": {
+        "name": "Degree days (7 days)"
+      }
+    }
+  }
+}

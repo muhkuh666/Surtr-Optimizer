@@ -1,0 +1,13 @@
+{
+  "domain": "surtr_optimizer",
+  "name": "Surtr Optimizer",
+  "codeowners": ["@muhkuh666"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/muhkuh666/Surtr-Optimizer",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/muhkuh666/Surtr-Optimizer/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
